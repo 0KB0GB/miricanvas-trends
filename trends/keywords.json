@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-11-29T21:47:43.375262+00:00",
+  "updatedAt": "2026-12-01T00:07:15.623145+00:00",
   "keywords": [
-    {
-      "keyword": "해군",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-25"
-    },
-    {
-      "keyword": "당구",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-26"
-    },
-    {
-      "keyword": "배당",
-      "addedAt": "2026-11-26",
-      "lastActive": "2026-11-26"
-    },
-    {
-      "keyword": "법학적성시험",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-27"
-    },
-    {
-      "keyword": "탄핵",
-      "addedAt": "2026-11-26",
-      "lastActive": "2026-11-27"
-    },
-    {
-      "keyword": "배구",
-      "addedAt": "2026-11-26",
-      "lastActive": "2026-11-27"
-    },
-    {
-      "keyword": "파기환송",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-27"
-    },
     {
       "keyword": "thời tiết",
       "addedAt": "2026-11-27",
@@ -62,11 +27,6 @@
       "lastActive": "2026-11-28"
     },
     {
-      "keyword": "폭설",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
-    },
-    {
       "keyword": "디트로이트 타이거스",
       "addedAt": "2026-11-25",
       "lastActive": "2026-11-29"
@@ -82,11 +42,6 @@
       "lastActive": "2026-11-29"
     },
     {
-      "keyword": "청룡영화상",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
-    },
-    {
       "keyword": "조원태",
       "addedAt": "2026-11-25",
       "lastActive": "2026-11-29"
@@ -94,36 +49,6 @@
     {
       "keyword": "이강인",
       "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "굿파트너2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "연애남매2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "강지영",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "한지민",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "한국은행 기준금리",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "레알마드리드",
-      "addedAt": "2026-11-28",
       "lastActive": "2026-11-29"
     },
     {
@@ -137,11 +62,6 @@
       "lastActive": "2026-11-29"
     },
     {
-      "keyword": "엔비디아",
-      "addedAt": "2026-11-29",
-      "lastActive": "2026-11-29"
-    },
-    {
       "keyword": "부동산",
       "addedAt": "2026-11-29",
       "lastActive": "2026-11-29"
@@ -150,6 +70,86 @@
       "keyword": "투자",
       "addedAt": "2026-11-29",
       "lastActive": "2026-11-29"
+    },
+    {
+      "keyword": "당구",
+      "addedAt": "2026-11-25",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "배구",
+      "addedAt": "2026-11-26",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "폭설",
+      "addedAt": "2026-11-25",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "청룡영화상",
+      "addedAt": "2026-11-25",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "굿파트너2",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "연애남매2",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "강지영",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "한지민",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "한국은행 기준금리",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "레알마드리드",
+      "addedAt": "2026-11-28",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "엔비디아",
+      "addedAt": "2026-11-29",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "지민",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "미래에셋자산운용",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "수소연료전지",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "지역화폐",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "히샬리송",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
     }
   ]
 }
