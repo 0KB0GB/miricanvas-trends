@@ -1,75 +1,50 @@
 {
-  "updatedAt": "2026-12-01T00:07:15.623145+00:00",
+  "updatedAt": "2026-12-01T04:45:28.900248+00:00",
   "keywords": [
-    {
-      "keyword": "thời tiết",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-27"
-    },
-    {
-      "keyword": "국제 축구 연맹",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-27"
-    },
-    {
-      "keyword": "연금",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-11-28"
-    },
     {
       "keyword": "교통 사고",
       "addedAt": "2026-11-28",
-      "lastActive": "2026-11-28"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "재정",
       "addedAt": "2026-11-28",
-      "lastActive": "2026-11-28"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "디트로이트 타이거스",
       "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "최우제",
       "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "은퇴 요원 관리팀",
       "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "조원태",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "이강인",
       "addedAt": "2026-11-25",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "이정후",
       "addedAt": "2026-11-28",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "김호령",
       "addedAt": "2026-11-28",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "부동산",
       "addedAt": "2026-11-29",
-      "lastActive": "2026-11-29"
-    },
-    {
-      "keyword": "투자",
-      "addedAt": "2026-11-29",
-      "lastActive": "2026-11-29"
+      "lastActive": "2026-12-01"
     },
     {
       "keyword": "당구",
@@ -148,6 +123,31 @@
     },
     {
       "keyword": "히샬리송",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "fifa u-17 월드컵",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "헐 시티",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "채무",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "계엄",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-01"
+    },
+    {
+      "keyword": "맘스터치",
       "addedAt": "2026-12-01",
       "lastActive": "2026-12-01"
     }
