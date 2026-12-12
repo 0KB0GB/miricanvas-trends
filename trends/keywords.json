@@ -1,146 +1,6 @@
 {
-  "updatedAt": "2026-12-11T07:10:31.449735+00:00",
+  "updatedAt": "2026-12-12T07:07:04.155917+00:00",
   "keywords": [
-    {
-      "keyword": "예방 접종",
-      "addedAt": "2026-12-05",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "지민",
-      "addedAt": "2026-12-01",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "지역화폐",
-      "addedAt": "2026-12-01",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "히샬리송",
-      "addedAt": "2026-12-01",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "양자내성암호",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "연애남매2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "한지민",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "배구",
-      "addedAt": "2026-11-26",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "티켓링크",
-      "addedAt": "2026-12-02",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "폭설",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "굿파트너2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "엔비디아",
-      "addedAt": "2026-11-29",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "젠슨황 청문회",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "이기인",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "페덱",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "최요삼",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "계엄",
-      "addedAt": "2026-12-04",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "전병우",
-      "addedAt": "2026-12-08",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "복권",
-      "addedAt": "2026-12-08",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "모덱서스",
-      "addedAt": "2026-12-09",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "러블리즈",
-      "addedAt": "2026-12-09",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "이현경",
-      "addedAt": "2026-12-09",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "상급종합병원",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "모기",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "과천시의회",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "케빈 워시",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "네일",
-      "addedAt": "2026-12-11",
-      "lastActive": "2026-12-11"
-    },
-    {
-      "keyword": "안세영 경기",
-      "addedAt": "2026-12-11",
-      "lastActive": "2026-12-11"
-    },
     {
       "keyword": "헤비급",
       "addedAt": "2026-12-11",
@@ -150,6 +10,146 @@
       "keyword": "부평구",
       "addedAt": "2026-12-11",
       "lastActive": "2026-12-11"
+    },
+    {
+      "keyword": "예방 접종",
+      "addedAt": "2026-12-05",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "지민",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "지역화폐",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "히샬리송",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "양자내성암호",
+      "addedAt": "2026-12-03",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "한지민",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "배구",
+      "addedAt": "2026-11-26",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "티켓링크",
+      "addedAt": "2026-12-02",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "폭설",
+      "addedAt": "2026-11-25",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "굿파트너2",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "엔비디아",
+      "addedAt": "2026-11-29",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "이기인",
+      "addedAt": "2026-12-03",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "페덱",
+      "addedAt": "2026-12-03",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "전병우",
+      "addedAt": "2026-12-08",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "복권",
+      "addedAt": "2026-12-08",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "모덱서스",
+      "addedAt": "2026-12-09",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "러블리즈",
+      "addedAt": "2026-12-09",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "이현경",
+      "addedAt": "2026-12-09",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "상급종합병원",
+      "addedAt": "2026-12-10",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "모기",
+      "addedAt": "2026-12-10",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "케빈 워시",
+      "addedAt": "2026-12-10",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "네일",
+      "addedAt": "2026-12-11",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "안세영 경기",
+      "addedAt": "2026-12-11",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "김가연",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "넥슨라이브",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "천무 다연장로켓",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "핫픽스",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-12"
+    },
+    {
+      "keyword": "육상 경기",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-12"
     }
   ]
 }
