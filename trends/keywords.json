@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2026-12-13T05:39:36.781024+00:00",
+  "updatedAt": "2026-12-14T05:07:50.683184+00:00",
   "keywords": [
-    {
-      "keyword": "이기인",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-12"
-    },
-    {
-      "keyword": "페덱",
-      "addedAt": "2026-12-03",
-      "lastActive": "2026-12-12"
-    },
-    {
-      "keyword": "러블리즈",
-      "addedAt": "2026-12-09",
-      "lastActive": "2026-12-12"
-    },
-    {
-      "keyword": "모기",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-12"
-    },
-    {
-      "keyword": "천무 다연장로켓",
-      "addedAt": "2026-12-12",
-      "lastActive": "2026-12-12"
-    },
     {
       "keyword": "핫픽스",
       "addedAt": "2026-12-12",
@@ -35,21 +10,6 @@
       "keyword": "육상 경기",
       "addedAt": "2026-12-12",
       "lastActive": "2026-12-12"
-    },
-    {
-      "keyword": "예방 접종",
-      "addedAt": "2026-12-05",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "지민",
-      "addedAt": "2026-12-01",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "지역화폐",
-      "addedAt": "2026-12-01",
-      "lastActive": "2026-12-13"
     },
     {
       "keyword": "한지민",
@@ -67,78 +27,8 @@
       "lastActive": "2026-12-13"
     },
     {
-      "keyword": "폭설",
-      "addedAt": "2026-11-25",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "굿파트너2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "엔비디아",
-      "addedAt": "2026-11-29",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "전병우",
-      "addedAt": "2026-12-08",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "복권",
-      "addedAt": "2026-12-08",
-      "lastActive": "2026-12-13"
-    },
-    {
       "keyword": "모덱서스",
       "addedAt": "2026-12-09",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "이현경",
-      "addedAt": "2026-12-09",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "상급종합병원",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "케빈 워시",
-      "addedAt": "2026-12-10",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "네일",
-      "addedAt": "2026-12-11",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "안세영 경기",
-      "addedAt": "2026-12-11",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "김가연",
-      "addedAt": "2026-12-12",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "넥슨라이브",
-      "addedAt": "2026-12-12",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "김주형",
-      "addedAt": "2026-12-13",
-      "lastActive": "2026-12-13"
-    },
-    {
-      "keyword": "김동현",
-      "addedAt": "2026-12-13",
       "lastActive": "2026-12-13"
     },
     {
@@ -150,6 +40,116 @@
       "keyword": "김부겸",
       "addedAt": "2026-12-13",
       "lastActive": "2026-12-13"
+    },
+    {
+      "keyword": "이기인",
+      "addedAt": "2026-12-03",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "예방 접종",
+      "addedAt": "2026-12-05",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "지민",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "지역화폐",
+      "addedAt": "2026-12-01",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "폭설",
+      "addedAt": "2026-11-25",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "굿파트너2",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "엔비디아",
+      "addedAt": "2026-11-29",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "전병우",
+      "addedAt": "2026-12-08",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "복권",
+      "addedAt": "2026-12-08",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "이현경",
+      "addedAt": "2026-12-09",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "상급종합병원",
+      "addedAt": "2026-12-10",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "케빈 워시",
+      "addedAt": "2026-12-10",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "네일",
+      "addedAt": "2026-12-11",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "안세영 경기",
+      "addedAt": "2026-12-11",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "김가연",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "넥슨라이브",
+      "addedAt": "2026-12-12",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "김주형",
+      "addedAt": "2026-12-13",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "김동현",
+      "addedAt": "2026-12-13",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "나솔사계",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "방탄소년단",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "12 월 14 일",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-14"
+    },
+    {
+      "keyword": "삼성반도체",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-14"
     }
   ]
 }
