@@ -1,718 +1,718 @@
 {
-  "updatedAt": "2026-12-14T05:07:50.683700+00:00",
+  "updatedAt": "2026-12-15T11:31:12.692644+00:00",
   "source": "naver-datalab-hub+google-trends",
   "period": {
-    "start": "2026-11-29",
-    "end": "2026-12-12"
+    "start": "2026-11-30",
+    "end": "2026-12-13"
   },
   "weeklyPeriod": {
-    "start": "2026-10-18",
-    "end": "2026-12-12"
+    "start": "2026-10-19",
+    "end": "2026-12-13"
   },
   "keywords": [
     {
       "keyword": "스티커",
-      "recentAvg": 30.9,
-      "prevAvg": 40.07,
-      "delta": -9.17,
-      "ratio": 0.77
+      "recentAvg": 30.81,
+      "prevAvg": 39.48,
+      "delta": -8.66,
+      "ratio": 0.78
     },
     {
       "keyword": "일러스트",
-      "recentAvg": 23.92,
-      "prevAvg": 22.38,
-      "delta": 1.54,
-      "ratio": 1.07
+      "recentAvg": 23.75,
+      "prevAvg": 22.77,
+      "delta": 0.99,
+      "ratio": 1.04
     },
     {
       "keyword": "클립아트",
-      "recentAvg": 3.96,
-      "prevAvg": 4.13,
-      "delta": -0.17,
-      "ratio": 0.96
+      "recentAvg": 3.86,
+      "prevAvg": 4.25,
+      "delta": -0.39,
+      "ratio": 0.91
     },
     {
       "keyword": "손그림",
-      "recentAvg": 1.53,
-      "prevAvg": 1.95,
-      "delta": -0.42,
-      "ratio": 0.79
+      "recentAvg": 1.6,
+      "prevAvg": 1.87,
+      "delta": -0.27,
+      "ratio": 0.86
     },
     {
       "keyword": "캐릭터",
-      "recentAvg": 88.69,
-      "prevAvg": 86.9,
-      "delta": 1.78,
-      "ratio": 1.02
+      "recentAvg": 87.96,
+      "prevAvg": 88.3,
+      "delta": -0.34,
+      "ratio": 1.0
     },
     {
       "keyword": "이모티콘",
-      "recentAvg": 83.13,
-      "prevAvg": 87.11,
-      "delta": -3.98,
-      "ratio": 0.95
-    },
-    {
-      "keyword": "배경",
-      "recentAvg": 19.2,
-      "prevAvg": 20.19,
-      "delta": -1.0,
-      "ratio": 0.95
-    },
-    {
-      "keyword": "패턴",
-      "recentAvg": 11.78,
-      "prevAvg": 11.97,
-      "delta": -0.19,
-      "ratio": 0.98
-    },
-    {
-      "keyword": "프레임",
-      "recentAvg": 22.34,
-      "prevAvg": 35.28,
-      "delta": -12.94,
-      "ratio": 0.63
-    },
-    {
-      "keyword": "뱃지",
-      "recentAvg": 22.42,
-      "prevAvg": 21.78,
-      "delta": 0.65,
-      "ratio": 1.03
-    },
-    {
-      "keyword": "엽서",
-      "recentAvg": 0.25,
-      "prevAvg": 0.24,
-      "delta": 0.01,
-      "ratio": 1.04
-    },
-    {
-      "keyword": "카드",
-      "recentAvg": 0.88,
-      "prevAvg": 1.82,
-      "delta": -0.94,
-      "ratio": 0.48
-    },
-    {
-      "keyword": "포스터",
-      "recentAvg": 0.39,
-      "prevAvg": 0.4,
-      "delta": -0.02,
+      "recentAvg": 83.36,
+      "prevAvg": 87.13,
+      "delta": -3.77,
       "ratio": 0.96
     },
     {
+      "keyword": "배경",
+      "recentAvg": 18.89,
+      "prevAvg": 19.99,
+      "delta": -1.1,
+      "ratio": 0.94
+    },
+    {
+      "keyword": "패턴",
+      "recentAvg": 11.57,
+      "prevAvg": 11.72,
+      "delta": -0.15,
+      "ratio": 0.99
+    },
+    {
+      "keyword": "프레임",
+      "recentAvg": 22.8,
+      "prevAvg": 33.05,
+      "delta": -10.25,
+      "ratio": 0.69
+    },
+    {
+      "keyword": "뱃지",
+      "recentAvg": 23.06,
+      "prevAvg": 21.76,
+      "delta": 1.29,
+      "ratio": 1.06
+    },
+    {
+      "keyword": "엽서",
+      "recentAvg": 0.26,
+      "prevAvg": 0.24,
+      "delta": 0.02,
+      "ratio": 1.09
+    },
+    {
+      "keyword": "카드",
+      "recentAvg": 0.76,
+      "prevAvg": 1.82,
+      "delta": -1.06,
+      "ratio": 0.42
+    },
+    {
+      "keyword": "포스터",
+      "recentAvg": 0.4,
+      "prevAvg": 0.4,
+      "delta": -0.01,
+      "ratio": 0.99
+    },
+    {
       "keyword": "달력",
-      "recentAvg": 69.24,
-      "prevAvg": 73.17,
-      "delta": -3.93,
-      "ratio": 0.95
+      "recentAvg": 69.6,
+      "prevAvg": 72.85,
+      "delta": -3.25,
+      "ratio": 0.96
     },
     {
       "keyword": "다이어리",
-      "recentAvg": 4.09,
-      "prevAvg": 4.02,
-      "delta": 0.07,
-      "ratio": 1.02
-    },
-    {
-      "keyword": "플래너",
-      "recentAvg": 24.7,
-      "prevAvg": 25.17,
-      "delta": -0.46,
+      "recentAvg": 4.06,
+      "prevAvg": 4.14,
+      "delta": -0.08,
       "ratio": 0.98
     },
     {
+      "keyword": "플래너",
+      "recentAvg": 24.44,
+      "prevAvg": 25.8,
+      "delta": -1.37,
+      "ratio": 0.95
+    },
+    {
       "keyword": "마스킹테이프",
-      "recentAvg": 58.68,
-      "prevAvg": 76.41,
-      "delta": -17.73,
-      "ratio": 0.77
+      "recentAvg": 59.28,
+      "prevAvg": 74.64,
+      "delta": -15.36,
+      "ratio": 0.79
     },
     {
       "keyword": "다꾸",
-      "recentAvg": 18.45,
-      "prevAvg": 16.57,
-      "delta": 1.88,
-      "ratio": 1.11
+      "recentAvg": 18.26,
+      "prevAvg": 17.21,
+      "delta": 1.05,
+      "ratio": 1.06
     },
     {
       "keyword": "굿즈",
-      "recentAvg": 28.99,
-      "prevAvg": 26.79,
-      "delta": 2.2,
-      "ratio": 1.08
+      "recentAvg": 29.04,
+      "prevAvg": 27.58,
+      "delta": 1.45,
+      "ratio": 1.05
     },
     {
       "keyword": "폰꾸미기",
-      "recentAvg": 1.01,
-      "prevAvg": 1.5,
-      "delta": -0.49,
-      "ratio": 0.67
+      "recentAvg": 1.06,
+      "prevAvg": 1.46,
+      "delta": -0.4,
+      "ratio": 0.72
     },
     {
       "keyword": "크리스마스",
-      "recentAvg": 54.06,
-      "prevAvg": 52.07,
-      "delta": 1.98,
-      "ratio": 1.04
+      "recentAvg": 54.9,
+      "prevAvg": 53.37,
+      "delta": 1.53,
+      "ratio": 1.03
     },
     {
       "keyword": "크리스마스 트리",
-      "recentAvg": 67.13,
-      "prevAvg": 87.69,
-      "delta": -20.56,
-      "ratio": 0.77
+      "recentAvg": 61.25,
+      "prevAvg": 87.91,
+      "delta": -26.66,
+      "ratio": 0.7
     },
     {
       "keyword": "산타",
-      "recentAvg": 6.08,
-      "prevAvg": 5.5,
-      "delta": 0.58,
-      "ratio": 1.11
+      "recentAvg": 6.14,
+      "prevAvg": 5.71,
+      "delta": 0.43,
+      "ratio": 1.07
     },
     {
       "keyword": "연말",
-      "recentAvg": 2.54,
-      "prevAvg": 2.5,
-      "delta": 0.04,
-      "ratio": 1.02
+      "recentAvg": 2.52,
+      "prevAvg": 2.57,
+      "delta": -0.05,
+      "ratio": 0.98
     },
     {
       "keyword": "새해",
-      "recentAvg": 1.24,
-      "prevAvg": 1.03,
-      "delta": 0.21,
-      "ratio": 1.21
+      "recentAvg": 1.28,
+      "prevAvg": 1.08,
+      "delta": 0.2,
+      "ratio": 1.19
     },
     {
       "keyword": "신년",
-      "recentAvg": 2.67,
+      "recentAvg": 2.76,
       "prevAvg": 2.21,
-      "delta": 0.45,
-      "ratio": 1.21
+      "delta": 0.55,
+      "ratio": 1.25
     },
     {
       "keyword": "설날",
-      "recentAvg": 82.38,
-      "prevAvg": 72.65,
-      "delta": 9.73,
-      "ratio": 1.13
+      "recentAvg": 83.51,
+      "prevAvg": 74.62,
+      "delta": 8.89,
+      "ratio": 1.12
     },
     {
       "keyword": "발렌타인",
-      "recentAvg": 17.3,
-      "prevAvg": 13.23,
-      "delta": 4.08,
-      "ratio": 1.31
+      "recentAvg": 17.46,
+      "prevAvg": 12.98,
+      "delta": 4.49,
+      "ratio": 1.35
     },
     {
       "keyword": "눈사람",
-      "recentAvg": 19.27,
-      "prevAvg": 19.87,
-      "delta": -0.6,
-      "ratio": 0.97
+      "recentAvg": 19.21,
+      "prevAvg": 20.02,
+      "delta": -0.81,
+      "ratio": 0.96
     },
     {
       "keyword": "눈송이",
-      "recentAvg": 3.42,
-      "prevAvg": 3.57,
-      "delta": -0.16,
+      "recentAvg": 3.43,
+      "prevAvg": 3.58,
+      "delta": -0.15,
       "ratio": 0.96
     },
     {
       "keyword": "겨울",
-      "recentAvg": 18.67,
-      "prevAvg": 25.7,
-      "delta": -7.03,
-      "ratio": 0.73
+      "recentAvg": 17.79,
+      "prevAvg": 25.34,
+      "delta": -7.55,
+      "ratio": 0.7
     },
     {
       "keyword": "눈",
-      "recentAvg": 55.06,
-      "prevAvg": 24.31,
-      "delta": 30.75,
-      "ratio": 2.26
+      "recentAvg": 56.49,
+      "prevAvg": 24.61,
+      "delta": 31.88,
+      "ratio": 2.3
     },
     {
       "keyword": "방한",
-      "recentAvg": 2.31,
-      "prevAvg": 2.2,
-      "delta": 0.1,
-      "ratio": 1.05
+      "recentAvg": 2.3,
+      "prevAvg": 2.11,
+      "delta": 0.19,
+      "ratio": 1.09
     },
     {
       "keyword": "크리스마스 카드",
-      "recentAvg": 42.17,
-      "prevAvg": 33.53,
-      "delta": 8.64,
-      "ratio": 1.26
+      "recentAvg": 42.95,
+      "prevAvg": 34.57,
+      "delta": 8.37,
+      "ratio": 1.24
     },
     {
       "keyword": "연말 파티",
-      "recentAvg": 3.05,
-      "prevAvg": 3.23,
+      "recentAvg": 3.06,
+      "prevAvg": 3.24,
       "delta": -0.18,
-      "ratio": 0.94
+      "ratio": 0.95
     },
     {
       "keyword": "송년회",
-      "recentAvg": 63.79,
-      "prevAvg": 49.51,
-      "delta": 14.28,
-      "ratio": 1.29
+      "recentAvg": 64.52,
+      "prevAvg": 50.51,
+      "delta": 14.01,
+      "ratio": 1.28
     },
     {
       "keyword": "신년회",
-      "recentAvg": 10.52,
-      "prevAvg": 8.12,
-      "delta": 2.4,
-      "ratio": 1.3
+      "recentAvg": 10.81,
+      "prevAvg": 8.38,
+      "delta": 2.42,
+      "ratio": 1.29
     },
     {
       "keyword": "해돋이",
-      "recentAvg": 8.09,
+      "recentAvg": 8.13,
       "prevAvg": 7.18,
-      "delta": 0.91,
+      "delta": 0.95,
       "ratio": 1.13
     },
     {
       "keyword": "겨울방학",
-      "recentAvg": 6.0,
-      "prevAvg": 5.04,
-      "delta": 0.96,
-      "ratio": 1.19
+      "recentAvg": 6.2,
+      "prevAvg": 5.05,
+      "delta": 1.15,
+      "ratio": 1.23
     },
     {
       "keyword": "스키",
-      "recentAvg": 10.58,
-      "prevAvg": 10.46,
-      "delta": 0.12,
-      "ratio": 1.01
+      "recentAvg": 10.52,
+      "prevAvg": 10.49,
+      "delta": 0.03,
+      "ratio": 1.0
     },
     {
       "keyword": "붕어빵",
-      "recentAvg": 47.72,
-      "prevAvg": 53.78,
-      "delta": -6.05,
-      "ratio": 0.89
+      "recentAvg": 47.82,
+      "prevAvg": 52.19,
+      "delta": -4.37,
+      "ratio": 0.92
     },
     {
       "keyword": "호빵",
-      "recentAvg": 23.45,
-      "prevAvg": 27.93,
-      "delta": -4.48,
-      "ratio": 0.84
+      "recentAvg": 26.54,
+      "prevAvg": 27.14,
+      "delta": -0.6,
+      "ratio": 0.98
     },
     {
       "keyword": "핫팩",
-      "recentAvg": 55.48,
-      "prevAvg": 74.77,
-      "delta": -19.3,
-      "ratio": 0.74
+      "recentAvg": 57.28,
+      "prevAvg": 68.76,
+      "delta": -11.48,
+      "ratio": 0.83
     },
     {
       "keyword": "손난로",
-      "recentAvg": 10.38,
-      "prevAvg": 18.51,
-      "delta": -8.13,
-      "ratio": 0.56
+      "recentAvg": 10.61,
+      "prevAvg": 17.1,
+      "delta": -6.49,
+      "ratio": 0.62
     },
     {
       "keyword": "코코아",
-      "recentAvg": 5.23,
-      "prevAvg": 4.97,
-      "delta": 0.26,
+      "recentAvg": 5.22,
+      "prevAvg": 4.99,
+      "delta": 0.23,
       "ratio": 1.05
     },
     {
       "keyword": "귤",
-      "recentAvg": 29.43,
-      "prevAvg": 32.24,
-      "delta": -2.81,
-      "ratio": 0.91
-    },
-    {
-      "keyword": "김장",
-      "recentAvg": 3.73,
-      "prevAvg": 6.39,
-      "delta": -2.66,
-      "ratio": 0.58
-    },
-    {
-      "keyword": "동지",
-      "recentAvg": 71.98,
-      "prevAvg": 47.63,
-      "delta": 24.36,
-      "ratio": 1.51
-    },
-    {
-      "keyword": "크리스마스 선물",
-      "recentAvg": 47.23,
-      "prevAvg": 31.14,
-      "delta": 16.08,
-      "ratio": 1.52
-    },
-    {
-      "keyword": "연말정산",
-      "recentAvg": 43.81,
-      "prevAvg": 30.86,
-      "delta": 12.95,
-      "ratio": 1.42
-    },
-    {
-      "keyword": "이기인",
-      "recentAvg": 34.6,
-      "prevAvg": 27.51,
-      "delta": 7.09,
-      "ratio": 1.26
-    },
-    {
-      "keyword": "페덱",
-      "recentAvg": 8.81,
-      "prevAvg": 24.6,
-      "delta": -15.78,
-      "ratio": 0.36
-    },
-    {
-      "keyword": "러블리즈",
-      "recentAvg": 9.62,
-      "prevAvg": 17.26,
-      "delta": -7.63,
-      "ratio": 0.56
-    },
-    {
-      "keyword": "모기",
-      "recentAvg": 2.74,
-      "prevAvg": 2.72,
-      "delta": 0.03,
-      "ratio": 1.01
-    },
-    {
-      "keyword": "천무 다연장로켓",
-      "recentAvg": 0.04,
-      "prevAvg": 0.0,
-      "delta": 0.04,
-      "ratio": null
-    },
-    {
-      "keyword": "핫픽스",
-      "recentAvg": 1.79,
-      "prevAvg": 1.66,
-      "delta": 0.13,
-      "ratio": 1.08
-    },
-    {
-      "keyword": "육상 경기",
-      "recentAvg": 0.27,
-      "prevAvg": 0.0,
-      "delta": 0.27,
-      "ratio": null
-    },
-    {
-      "keyword": "예방 접종",
-      "recentAvg": 13.73,
-      "prevAvg": 13.75,
-      "delta": -0.02,
-      "ratio": 1.0
-    },
-    {
-      "keyword": "지민",
-      "recentAvg": 42.73,
-      "prevAvg": 54.38,
-      "delta": -11.65,
-      "ratio": 0.79
-    },
-    {
-      "keyword": "지역화폐",
-      "recentAvg": 16.53,
-      "prevAvg": 32.78,
-      "delta": -16.25,
-      "ratio": 0.5
-    },
-    {
-      "keyword": "한지민",
-      "recentAvg": 2.86,
-      "prevAvg": 4.05,
-      "delta": -1.18,
-      "ratio": 0.71
-    },
-    {
-      "keyword": "배구",
-      "recentAvg": 3.04,
-      "prevAvg": 3.0,
-      "delta": 0.04,
-      "ratio": 1.01
-    },
-    {
-      "keyword": "티켓링크",
-      "recentAvg": 3.41,
-      "prevAvg": 3.81,
-      "delta": -0.39,
+      "recentAvg": 29.07,
+      "prevAvg": 32.36,
+      "delta": -3.28,
       "ratio": 0.9
     },
     {
-      "keyword": "폭설",
-      "recentAvg": 12.21,
-      "prevAvg": 15.85,
-      "delta": -3.64,
-      "ratio": 0.77
+      "keyword": "김장",
+      "recentAvg": 3.47,
+      "prevAvg": 5.86,
+      "delta": -2.39,
+      "ratio": 0.59
     },
     {
-      "keyword": "굿파트너2",
-      "recentAvg": 40.63,
-      "prevAvg": 32.0,
-      "delta": 8.63,
-      "ratio": 1.27
+      "keyword": "동지",
+      "recentAvg": 76.61,
+      "prevAvg": 48.7,
+      "delta": 27.91,
+      "ratio": 1.57
     },
     {
-      "keyword": "엔비디아",
-      "recentAvg": 73.05,
-      "prevAvg": 69.39,
-      "delta": 3.65,
-      "ratio": 1.05
+      "keyword": "크리스마스 선물",
+      "recentAvg": 49.52,
+      "prevAvg": 33.61,
+      "delta": 15.91,
+      "ratio": 1.47
     },
     {
-      "keyword": "전병우",
-      "recentAvg": 18.52,
-      "prevAvg": 4.85,
-      "delta": 13.67,
-      "ratio": 3.82
+      "keyword": "연말정산",
+      "recentAvg": 44.28,
+      "prevAvg": 32.55,
+      "delta": 11.73,
+      "ratio": 1.36
     },
     {
-      "keyword": "복권",
-      "recentAvg": 14.89,
-      "prevAvg": 15.27,
-      "delta": -0.38,
-      "ratio": 0.98
+      "keyword": "핫픽스",
+      "recentAvg": 0.2,
+      "prevAvg": 0.17,
+      "delta": 0.03,
+      "ratio": 1.17
+    },
+    {
+      "keyword": "육상 경기",
+      "recentAvg": 0.03,
+      "prevAvg": 0.0,
+      "delta": 0.03,
+      "ratio": null
+    },
+    {
+      "keyword": "한지민",
+      "recentAvg": 53.12,
+      "prevAvg": 71.54,
+      "delta": -18.42,
+      "ratio": 0.74
+    },
+    {
+      "keyword": "배구",
+      "recentAvg": 58.28,
+      "prevAvg": 56.53,
+      "delta": 1.75,
+      "ratio": 1.03
+    },
+    {
+      "keyword": "티켓링크",
+      "recentAvg": 65.16,
+      "prevAvg": 71.66,
+      "delta": -6.5,
+      "ratio": 0.91
     },
     {
       "keyword": "모덱서스",
-      "recentAvg": 7.51,
-      "prevAvg": 6.86,
-      "delta": 0.65,
-      "ratio": 1.1
+      "recentAvg": 22.2,
+      "prevAvg": 18.07,
+      "delta": 4.12,
+      "ratio": 1.23
+    },
+    {
+      "keyword": "스테픈 커리",
+      "recentAvg": 1.76,
+      "prevAvg": 1.39,
+      "delta": 0.36,
+      "ratio": 1.26
+    },
+    {
+      "keyword": "김부겸",
+      "recentAvg": 4.18,
+      "prevAvg": 2.58,
+      "delta": 1.6,
+      "ratio": 1.62
+    },
+    {
+      "keyword": "이기인",
+      "recentAvg": 34.44,
+      "prevAvg": 32.15,
+      "delta": 2.28,
+      "ratio": 1.07
+    },
+    {
+      "keyword": "예방 접종",
+      "recentAvg": 1.58,
+      "prevAvg": 1.56,
+      "delta": 0.02,
+      "ratio": 1.01
+    },
+    {
+      "keyword": "지민",
+      "recentAvg": 0.23,
+      "prevAvg": 0.26,
+      "delta": -0.03,
+      "ratio": 0.88
+    },
+    {
+      "keyword": "지역화폐",
+      "recentAvg": 0.09,
+      "prevAvg": 0.18,
+      "delta": -0.09,
+      "ratio": 0.49
+    },
+    {
+      "keyword": "폭설",
+      "recentAvg": 11.32,
+      "prevAvg": 14.94,
+      "delta": -3.62,
+      "ratio": 0.76
+    },
+    {
+      "keyword": "굿파트너2",
+      "recentAvg": 37.73,
+      "prevAvg": 36.75,
+      "delta": 0.98,
+      "ratio": 1.03
+    },
+    {
+      "keyword": "엔비디아",
+      "recentAvg": 10.68,
+      "prevAvg": 10.49,
+      "delta": 0.19,
+      "ratio": 1.02
+    },
+    {
+      "keyword": "전병우",
+      "recentAvg": 22.98,
+      "prevAvg": 8.8,
+      "delta": 14.18,
+      "ratio": 2.61
+    },
+    {
+      "keyword": "복권",
+      "recentAvg": 20.34,
+      "prevAvg": 20.65,
+      "delta": -0.31,
+      "ratio": 0.99
     },
     {
       "keyword": "이현경",
-      "recentAvg": 2.93,
-      "prevAvg": 0.24,
-      "delta": 2.7,
-      "ratio": 12.38
+      "recentAvg": 4.0,
+      "prevAvg": 0.34,
+      "delta": 3.66,
+      "ratio": 11.77
     },
     {
       "keyword": "상급종합병원",
-      "recentAvg": 23.67,
-      "prevAvg": 3.91,
-      "delta": 19.76,
-      "ratio": 6.05
+      "recentAvg": 6.65,
+      "prevAvg": 1.03,
+      "delta": 5.62,
+      "ratio": 6.45
     },
     {
       "keyword": "케빈 워시",
-      "recentAvg": 3.84,
-      "prevAvg": 0.73,
-      "delta": 3.11,
-      "ratio": 5.24
+      "recentAvg": 1.02,
+      "prevAvg": 0.2,
+      "delta": 0.82,
+      "ratio": 5.1
     },
     {
       "keyword": "네일",
-      "recentAvg": 67.38,
-      "prevAvg": 59.67,
-      "delta": 7.71,
+      "recentAvg": 68.39,
+      "prevAvg": 60.59,
+      "delta": 7.8,
       "ratio": 1.13
     },
     {
       "keyword": "안세영 경기",
-      "recentAvg": 10.03,
-      "prevAvg": 0.64,
-      "delta": 9.39,
-      "ratio": 15.6
+      "recentAvg": 10.12,
+      "prevAvg": 0.7,
+      "delta": 9.41,
+      "ratio": 14.36
     },
     {
       "keyword": "김가연",
-      "recentAvg": 25.35,
-      "prevAvg": 6.86,
-      "delta": 18.49,
-      "ratio": 3.69
+      "recentAvg": 29.6,
+      "prevAvg": 8.15,
+      "delta": 21.45,
+      "ratio": 3.63
     },
     {
       "keyword": "넥슨라이브",
-      "recentAvg": 16.86,
+      "recentAvg": 12.98,
       "prevAvg": 0.0,
-      "delta": 16.86,
+      "delta": 12.98,
       "ratio": null
     },
     {
       "keyword": "김주형",
-      "recentAvg": 6.55,
-      "prevAvg": 4.58,
-      "delta": 1.98,
-      "ratio": 1.43
+      "recentAvg": 6.47,
+      "prevAvg": 4.32,
+      "delta": 2.14,
+      "ratio": 1.5
     },
     {
       "keyword": "김동현",
-      "recentAvg": 34.76,
-      "prevAvg": 29.4,
-      "delta": 5.36,
-      "ratio": 1.18
+      "recentAvg": 19.3,
+      "prevAvg": 16.09,
+      "delta": 3.22,
+      "ratio": 1.2
     },
     {
-      "keyword": "스테픈 커리",
-      "recentAvg": 3.2,
-      "prevAvg": 2.5,
-      "delta": 0.69,
-      "ratio": 1.28
+      "keyword": "나솔사계",
+      "recentAvg": 24.14,
+      "prevAvg": 9.58,
+      "delta": 14.56,
+      "ratio": 2.52
     },
     {
-      "keyword": "김부겸",
-      "recentAvg": 4.97,
-      "prevAvg": 4.74,
-      "delta": 0.23,
-      "ratio": 1.05
+      "keyword": "방탄소년단",
+      "recentAvg": 26.26,
+      "prevAvg": 25.7,
+      "delta": 0.56,
+      "ratio": 1.02
+    },
+    {
+      "keyword": "12 월 14 일",
+      "recentAvg": 1.89,
+      "prevAvg": 0.73,
+      "delta": 1.16,
+      "ratio": 2.61
+    },
+    {
+      "keyword": "삼성반도체",
+      "recentAvg": 0.96,
+      "prevAvg": 0.93,
+      "delta": 0.03,
+      "ratio": 1.03
     }
   ],
   "risers": [
     {
       "keyword": "눈",
-      "recentAvg": 55.06,
-      "prevAvg": 24.31,
-      "delta": 30.75,
-      "ratio": 2.26
+      "recentAvg": 56.49,
+      "prevAvg": 24.61,
+      "delta": 31.88,
+      "ratio": 2.3
     },
     {
       "keyword": "동지",
-      "recentAvg": 71.98,
-      "prevAvg": 47.63,
-      "delta": 24.36,
-      "ratio": 1.51
-    },
-    {
-      "keyword": "상급종합병원",
-      "recentAvg": 23.67,
-      "prevAvg": 3.91,
-      "delta": 19.76,
-      "ratio": 6.05
+      "recentAvg": 76.61,
+      "prevAvg": 48.7,
+      "delta": 27.91,
+      "ratio": 1.57
     },
     {
       "keyword": "김가연",
-      "recentAvg": 25.35,
-      "prevAvg": 6.86,
-      "delta": 18.49,
-      "ratio": 3.69
-    },
-    {
-      "keyword": "넥슨라이브",
-      "recentAvg": 16.86,
-      "prevAvg": 0.0,
-      "delta": 16.86,
-      "ratio": null
+      "recentAvg": 29.6,
+      "prevAvg": 8.15,
+      "delta": 21.45,
+      "ratio": 3.63
     },
     {
       "keyword": "크리스마스 선물",
-      "recentAvg": 47.23,
-      "prevAvg": 31.14,
-      "delta": 16.08,
-      "ratio": 1.52
+      "recentAvg": 49.52,
+      "prevAvg": 33.61,
+      "delta": 15.91,
+      "ratio": 1.47
     },
     {
-      "keyword": "송년회",
-      "recentAvg": 63.79,
-      "prevAvg": 49.51,
-      "delta": 14.28,
-      "ratio": 1.29
+      "keyword": "나솔사계",
+      "recentAvg": 24.14,
+      "prevAvg": 9.58,
+      "delta": 14.56,
+      "ratio": 2.52
     },
     {
       "keyword": "전병우",
-      "recentAvg": 18.52,
-      "prevAvg": 4.85,
-      "delta": 13.67,
-      "ratio": 3.82
+      "recentAvg": 22.98,
+      "prevAvg": 8.8,
+      "delta": 14.18,
+      "ratio": 2.61
+    },
+    {
+      "keyword": "송년회",
+      "recentAvg": 64.52,
+      "prevAvg": 50.51,
+      "delta": 14.01,
+      "ratio": 1.28
+    },
+    {
+      "keyword": "넥슨라이브",
+      "recentAvg": 12.98,
+      "prevAvg": 0.0,
+      "delta": 12.98,
+      "ratio": null
     },
     {
       "keyword": "연말정산",
-      "recentAvg": 43.81,
-      "prevAvg": 30.86,
-      "delta": 12.95,
-      "ratio": 1.42
+      "recentAvg": 44.28,
+      "prevAvg": 32.55,
+      "delta": 11.73,
+      "ratio": 1.36
     },
     {
-      "keyword": "설날",
-      "recentAvg": 82.38,
-      "prevAvg": 72.65,
-      "delta": 9.73,
-      "ratio": 1.13
+      "keyword": "안세영 경기",
+      "recentAvg": 10.12,
+      "prevAvg": 0.7,
+      "delta": 9.41,
+      "ratio": 14.36
     }
   ],
   "hottest": [
     {
       "keyword": "캐릭터",
-      "recentAvg": 88.69,
-      "prevAvg": 86.9,
-      "delta": 1.78,
-      "ratio": 1.02
-    },
-    {
-      "keyword": "이모티콘",
-      "recentAvg": 83.13,
-      "prevAvg": 87.11,
-      "delta": -3.98,
-      "ratio": 0.95
+      "recentAvg": 87.96,
+      "prevAvg": 88.3,
+      "delta": -0.34,
+      "ratio": 1.0
     },
     {
       "keyword": "설날",
-      "recentAvg": 82.38,
-      "prevAvg": 72.65,
-      "delta": 9.73,
-      "ratio": 1.13
+      "recentAvg": 83.51,
+      "prevAvg": 74.62,
+      "delta": 8.89,
+      "ratio": 1.12
     },
     {
-      "keyword": "엔비디아",
-      "recentAvg": 73.05,
-      "prevAvg": 69.39,
-      "delta": 3.65,
-      "ratio": 1.05
+      "keyword": "이모티콘",
+      "recentAvg": 83.36,
+      "prevAvg": 87.13,
+      "delta": -3.77,
+      "ratio": 0.96
     },
     {
       "keyword": "동지",
-      "recentAvg": 71.98,
-      "prevAvg": 47.63,
-      "delta": 24.36,
-      "ratio": 1.51
+      "recentAvg": 76.61,
+      "prevAvg": 48.7,
+      "delta": 27.91,
+      "ratio": 1.57
     },
     {
       "keyword": "달력",
-      "recentAvg": 69.24,
-      "prevAvg": 73.17,
-      "delta": -3.93,
-      "ratio": 0.95
+      "recentAvg": 69.6,
+      "prevAvg": 72.85,
+      "delta": -3.25,
+      "ratio": 0.96
     },
     {
       "keyword": "네일",
-      "recentAvg": 67.38,
-      "prevAvg": 59.67,
-      "delta": 7.71,
+      "recentAvg": 68.39,
+      "prevAvg": 60.59,
+      "delta": 7.8,
       "ratio": 1.13
     },
     {
-      "keyword": "크리스마스 트리",
-      "recentAvg": 67.13,
-      "prevAvg": 87.69,
-      "delta": -20.56,
-      "ratio": 0.77
+      "keyword": "티켓링크",
+      "recentAvg": 65.16,
+      "prevAvg": 71.66,
+      "delta": -6.5,
+      "ratio": 0.91
     },
     {
       "keyword": "송년회",
-      "recentAvg": 63.79,
-      "prevAvg": 49.51,
-      "delta": 14.28,
-      "ratio": 1.29
+      "recentAvg": 64.52,
+      "prevAvg": 50.51,
+      "delta": 14.01,
+      "ratio": 1.28
+    },
+    {
+      "keyword": "크리스마스 트리",
+      "recentAvg": 61.25,
+      "prevAvg": 87.91,
+      "delta": -26.66,
+      "ratio": 0.7
     },
     {
       "keyword": "마스킹테이프",
-      "recentAvg": 58.68,
-      "prevAvg": 76.41,
-      "delta": -17.73,
-      "ratio": 0.77
+      "recentAvg": 59.28,
+      "prevAvg": 74.64,
+      "delta": -15.36,
+      "ratio": 0.79
     }
   ],
   "weeklyKeywords": [
@@ -1067,6 +1067,62 @@
       "ratio": 2.7
     },
     {
+      "keyword": "핫픽스",
+      "recentAvg": 0.2,
+      "prevAvg": 0.2,
+      "delta": 0.01,
+      "ratio": 1.03
+    },
+    {
+      "keyword": "육상 경기",
+      "recentAvg": 0.01,
+      "prevAvg": 0.01,
+      "delta": -0.01,
+      "ratio": 0.52
+    },
+    {
+      "keyword": "한지민",
+      "recentAvg": 60.92,
+      "prevAvg": 18.92,
+      "delta": 42.01,
+      "ratio": 3.22
+    },
+    {
+      "keyword": "배구",
+      "recentAvg": 61.65,
+      "prevAvg": 42.85,
+      "delta": 18.8,
+      "ratio": 1.44
+    },
+    {
+      "keyword": "티켓링크",
+      "recentAvg": 81.57,
+      "prevAvg": 81.02,
+      "delta": 0.56,
+      "ratio": 1.01
+    },
+    {
+      "keyword": "모덱서스",
+      "recentAvg": 31.49,
+      "prevAvg": 0.0,
+      "delta": 31.49,
+      "ratio": null
+    },
+    {
+      "keyword": "스테픈 커리",
+      "recentAvg": 4.68,
+      "prevAvg": 5.45,
+      "delta": -0.77,
+      "ratio": 0.86
+    },
+    {
+      "keyword": "김부겸",
+      "recentAvg": 7.81,
+      "prevAvg": 10.72,
+      "delta": -2.91,
+      "ratio": 0.73
+    },
+    {
       "keyword": "이기인",
       "recentAvg": 49.6,
       "prevAvg": 2.78,
@@ -1074,101 +1130,38 @@
       "ratio": 17.83
     },
     {
-      "keyword": "페덱",
-      "recentAvg": 30.82,
-      "prevAvg": 63.64,
-      "delta": -32.81,
-      "ratio": 0.48
-    },
-    {
-      "keyword": "러블리즈",
-      "recentAvg": 27.19,
-      "prevAvg": 13.14,
-      "delta": 14.05,
-      "ratio": 2.07
-    },
-    {
-      "keyword": "모기",
-      "recentAvg": 8.1,
-      "prevAvg": 11.68,
-      "delta": -3.58,
-      "ratio": 0.69
-    },
-    {
-      "keyword": "천무 다연장로켓",
-      "recentAvg": 0.02,
-      "prevAvg": 0.0,
-      "delta": 0.02,
-      "ratio": null
-    },
-    {
-      "keyword": "핫픽스",
-      "recentAvg": 3.14,
-      "prevAvg": 3.04,
-      "delta": 0.1,
-      "ratio": 1.03
-    },
-    {
-      "keyword": "육상 경기",
-      "recentAvg": 0.09,
-      "prevAvg": 0.19,
-      "delta": -0.1,
-      "ratio": 0.48
-    },
-    {
       "keyword": "예방 접종",
-      "recentAvg": 23.41,
-      "prevAvg": 29.07,
-      "delta": -5.66,
+      "recentAvg": 4.38,
+      "prevAvg": 5.44,
+      "delta": -1.06,
       "ratio": 0.81
     },
     {
       "keyword": "지민",
-      "recentAvg": 78.63,
-      "prevAvg": 61.51,
-      "delta": 17.12,
+      "recentAvg": 0.58,
+      "prevAvg": 0.45,
+      "delta": 0.13,
       "ratio": 1.28
     },
     {
       "keyword": "지역화폐",
-      "recentAvg": 31.0,
-      "prevAvg": 19.43,
-      "delta": 11.58,
+      "recentAvg": 0.23,
+      "prevAvg": 0.14,
+      "delta": 0.09,
       "ratio": 1.6
     },
     {
-      "keyword": "한지민",
-      "recentAvg": 7.82,
-      "prevAvg": 2.43,
-      "delta": 5.39,
-      "ratio": 3.22
-    },
-    {
-      "keyword": "배구",
-      "recentAvg": 7.91,
-      "prevAvg": 5.5,
-      "delta": 2.41,
-      "ratio": 1.44
-    },
-    {
-      "keyword": "티켓링크",
-      "recentAvg": 10.47,
-      "prevAvg": 10.4,
-      "delta": 0.07,
-      "ratio": 1.01
-    },
-    {
       "keyword": "폭설",
-      "recentAvg": 44.19,
-      "prevAvg": 4.15,
-      "delta": 40.04,
+      "recentAvg": 39.41,
+      "prevAvg": 3.7,
+      "delta": 35.7,
       "ratio": 10.64
     },
     {
       "keyword": "굿파트너2",
-      "recentAvg": 85.2,
-      "prevAvg": 5.8,
-      "delta": 79.41,
+      "recentAvg": 75.99,
+      "prevAvg": 5.17,
+      "delta": 70.81,
       "ratio": 14.69
     },
     {
@@ -1180,44 +1173,37 @@
     },
     {
       "keyword": "전병우",
-      "recentAvg": 2.54,
-      "prevAvg": 0.87,
-      "delta": 1.66,
+      "recentAvg": 42.16,
+      "prevAvg": 14.5,
+      "delta": 27.65,
       "ratio": 2.91
     },
     {
       "keyword": "복권",
-      "recentAvg": 5.28,
-      "prevAvg": 5.76,
-      "delta": -0.48,
+      "recentAvg": 87.82,
+      "prevAvg": 95.75,
+      "delta": -7.93,
       "ratio": 0.92
     },
     {
-      "keyword": "모덱서스",
-      "recentAvg": 1.24,
-      "prevAvg": 0.0,
-      "delta": 1.24,
-      "ratio": null
-    },
-    {
       "keyword": "이현경",
-      "recentAvg": 0.32,
-      "prevAvg": 0.1,
-      "delta": 0.22,
+      "recentAvg": 5.36,
+      "prevAvg": 1.73,
+      "delta": 3.62,
       "ratio": 3.09
     },
     {
       "keyword": "상급종합병원",
-      "recentAvg": 11.17,
-      "prevAvg": 4.16,
-      "delta": 7.01,
+      "recentAvg": 10.22,
+      "prevAvg": 3.8,
+      "delta": 6.41,
       "ratio": 2.69
     },
     {
       "keyword": "케빈 워시",
-      "recentAvg": 2.29,
-      "prevAvg": 1.33,
-      "delta": 0.96,
+      "recentAvg": 2.09,
+      "prevAvg": 1.22,
+      "delta": 0.88,
       "ratio": 1.72
     },
     {
@@ -1243,46 +1229,60 @@
     },
     {
       "keyword": "넥슨라이브",
-      "recentAvg": 8.47,
-      "prevAvg": 2.4,
-      "delta": 6.07,
-      "ratio": 3.52
+      "recentAvg": 4.34,
+      "prevAvg": 1.36,
+      "delta": 2.98,
+      "ratio": 3.19
     },
     {
       "keyword": "김주형",
-      "recentAvg": 9.78,
-      "prevAvg": 10.87,
-      "delta": -1.1,
+      "recentAvg": 5.01,
+      "prevAvg": 5.57,
+      "delta": -0.56,
       "ratio": 0.9
     },
     {
       "keyword": "김동현",
-      "recentAvg": 72.68,
-      "prevAvg": 80.89,
-      "delta": -8.21,
+      "recentAvg": 49.63,
+      "prevAvg": 55.24,
+      "delta": -5.61,
       "ratio": 0.9
     },
     {
-      "keyword": "스테픈 커리",
-      "recentAvg": 6.54,
-      "prevAvg": 7.61,
-      "delta": -1.07,
-      "ratio": 0.86
+      "keyword": "나솔사계",
+      "recentAvg": 34.47,
+      "prevAvg": 43.2,
+      "delta": -8.73,
+      "ratio": 0.8
     },
     {
-      "keyword": "김부겸",
-      "recentAvg": 10.9,
-      "prevAvg": 14.97,
-      "delta": -4.07,
-      "ratio": 0.73
+      "keyword": "방탄소년단",
+      "recentAvg": 77.51,
+      "prevAvg": 65.86,
+      "delta": 11.65,
+      "ratio": 1.18
+    },
+    {
+      "keyword": "12 월 14 일",
+      "recentAvg": 2.21,
+      "prevAvg": 0.49,
+      "delta": 1.71,
+      "ratio": 4.48
+    },
+    {
+      "keyword": "삼성반도체",
+      "recentAvg": 2.61,
+      "prevAvg": 2.95,
+      "delta": -0.34,
+      "ratio": 0.88
     }
   ],
   "weeklyRisers": [
     {
       "keyword": "굿파트너2",
-      "recentAvg": 85.2,
-      "prevAvg": 5.8,
-      "delta": 79.41,
+      "recentAvg": 75.99,
+      "prevAvg": 5.17,
+      "delta": 70.81,
       "ratio": 14.69
     },
     {
@@ -1314,11 +1314,11 @@
       "ratio": 1.99
     },
     {
-      "keyword": "폭설",
-      "recentAvg": 44.19,
-      "prevAvg": 4.15,
-      "delta": 40.04,
-      "ratio": 10.64
+      "keyword": "한지민",
+      "recentAvg": 60.92,
+      "prevAvg": 18.92,
+      "delta": 42.01,
+      "ratio": 3.22
     },
     {
       "keyword": "설날",
@@ -1328,6 +1328,13 @@
       "ratio": 2.05
     },
     {
+      "keyword": "폭설",
+      "recentAvg": 39.41,
+      "prevAvg": 3.7,
+      "delta": 35.7,
+      "ratio": 10.64
+    },
+    {
       "keyword": "크리스마스",
       "recentAvg": 50.4,
       "prevAvg": 16.76,
@@ -1335,55 +1342,48 @@
       "ratio": 3.01
     },
     {
-      "keyword": "크리스마스 선물",
-      "recentAvg": 37.09,
-      "prevAvg": 5.62,
-      "delta": 31.47,
-      "ratio": 6.6
-    },
-    {
-      "keyword": "눈",
-      "recentAvg": 42.88,
-      "prevAvg": 18.62,
-      "delta": 24.26,
-      "ratio": 2.3
+      "keyword": "모덱서스",
+      "recentAvg": 31.49,
+      "prevAvg": 0.0,
+      "delta": 31.49,
+      "ratio": null
     }
   ],
   "discovered": [
     {
-      "keyword": "나솔사계",
-      "recentAvg": 23.12,
-      "prevAvg": 9.58,
-      "delta": 13.54,
-      "ratio": 2.41,
+      "keyword": "sll",
+      "recentAvg": 78.67,
+      "prevAvg": 35.05,
+      "delta": 43.62,
+      "ratio": 2.24,
       "traffic": null
     },
     {
-      "keyword": "방탄소년단",
-      "recentAvg": 26.34,
-      "prevAvg": 25.63,
-      "delta": 0.71,
-      "ratio": 1.03,
+      "keyword": "용인반도체클러스터",
+      "recentAvg": 26.11,
+      "prevAvg": 22.3,
+      "delta": 3.81,
+      "ratio": 1.17,
       "traffic": null
     },
     {
-      "keyword": "12 월 14 일",
-      "recentAvg": 0.76,
-      "prevAvg": 0.38,
-      "delta": 0.37,
-      "ratio": 1.98,
+      "keyword": "김동아",
+      "recentAvg": 4.78,
+      "prevAvg": 2.36,
+      "delta": 2.42,
+      "ratio": 2.03,
       "traffic": null
     },
     {
-      "keyword": "삼성반도체",
-      "recentAvg": 0.54,
-      "prevAvg": 0.54,
-      "delta": 0.01,
-      "ratio": 1.01,
+      "keyword": "천무 다연장로켓",
+      "recentAvg": 0.08,
+      "prevAvg": 0.0,
+      "delta": 0.08,
+      "ratio": null,
       "traffic": null
     },
     {
-      "keyword": "어뢰발사관",
+      "keyword": "한동훈 봉변",
       "recentAvg": 0.0,
       "prevAvg": 0.0,
       "delta": 0.0,
@@ -1391,7 +1391,7 @@
       "traffic": null
     },
     {
-      "keyword": "can vs nep",
+      "keyword": "서울 sk 대 수원 kt",
       "recentAvg": 0.0,
       "prevAvg": 0.0,
       "delta": 0.0,
@@ -1399,35 +1399,35 @@
       "traffic": null
     },
     {
-      "keyword": "연금 개혁",
-      "recentAvg": 0.04,
-      "prevAvg": 0.08,
-      "delta": -0.04,
-      "ratio": 0.55,
+      "keyword": "삼성 갤럭시 z 시리즈",
+      "recentAvg": 0.0,
+      "prevAvg": 0.0,
+      "delta": 0.0,
+      "ratio": 0.0,
       "traffic": null
     },
     {
-      "keyword": "서울주택도시개발공사",
-      "recentAvg": 1.11,
-      "prevAvg": 1.22,
-      "delta": -0.12,
-      "ratio": 0.9,
+      "keyword": "상여금",
+      "recentAvg": 2.05,
+      "prevAvg": 2.06,
+      "delta": -0.02,
+      "ratio": 0.99,
       "traffic": null
     },
     {
-      "keyword": "타자",
-      "recentAvg": 1.96,
-      "prevAvg": 2.1,
-      "delta": -0.15,
-      "ratio": 0.93,
+      "keyword": "울릉도",
+      "recentAvg": 32.69,
+      "prevAvg": 41.38,
+      "delta": -8.69,
+      "ratio": 0.79,
       "traffic": null
     },
     {
-      "keyword": "셀트리온",
-      "recentAvg": 59.48,
-      "prevAvg": 70.83,
-      "delta": -11.35,
-      "ratio": 0.84,
+      "keyword": "한덕수",
+      "recentAvg": 9.75,
+      "prevAvg": 24.89,
+      "delta": -15.14,
+      "ratio": 0.39,
       "traffic": null
     }
   ],
@@ -1437,16 +1437,16 @@
     "seasonal": 30,
     "discovered": 30,
     "added": [
-      "나솔사계",
-      "방탄소년단",
-      "12 월 14 일",
-      "삼성반도체"
+      "sll",
+      "용인반도체클러스터",
+      "김동아",
+      "천무 다연장로켓"
     ],
     "dropped": [
-      "페덱",
-      "러블리즈",
-      "모기",
-      "천무 다연장로켓"
+      "핫픽스",
+      "육상 경기",
+      "스테픈 커리",
+      "예방 접종"
     ]
   }
 }
