@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:59:45.338113+00:00",
+  "updatedAt": "2026-12-16T22:14:04.361943+00:00",
   "source": "naver-datalab-hub+google-trends",
   "period": {
     "start": "2026-12-01",
@@ -361,38 +361,38 @@
       "ratio": 1.24
     },
     {
-      "keyword": "지민",
-      "recentAvg": 4.36,
-      "prevAvg": 4.91,
-      "delta": -0.56,
-      "ratio": 0.89
+      "keyword": "복권",
+      "recentAvg": 37.07,
+      "prevAvg": 37.26,
+      "delta": -0.19,
+      "ratio": 0.99
     },
     {
-      "keyword": "지역화폐",
-      "recentAvg": 2.26,
-      "prevAvg": 3.75,
-      "delta": -1.5,
-      "ratio": 0.6
+      "keyword": "이현경",
+      "recentAvg": 4.02,
+      "prevAvg": 3.91,
+      "delta": 0.11,
+      "ratio": 1.03
+    },
+    {
+      "keyword": "천무 다연장로켓",
+      "recentAvg": 0.03,
+      "prevAvg": 0.0,
+      "delta": 0.03,
+      "ratio": null
     },
     {
       "keyword": "케빈 워시",
-      "recentAvg": 2.1,
-      "prevAvg": 0.5,
-      "delta": 1.6,
+      "recentAvg": 1.79,
+      "prevAvg": 0.42,
+      "delta": 1.37,
       "ratio": 4.24
     },
     {
-      "keyword": "삼성반도체",
-      "recentAvg": 0.87,
-      "prevAvg": 0.82,
-      "delta": 0.04,
-      "ratio": 1.05
-    },
-    {
       "keyword": "한지민",
-      "recentAvg": 51.2,
-      "prevAvg": 67.5,
-      "delta": -16.3,
+      "recentAvg": 43.72,
+      "prevAvg": 57.64,
+      "delta": -13.92,
       "ratio": 0.76
     },
     {
@@ -445,13 +445,6 @@
       "ratio": 0.96
     },
     {
-      "keyword": "엔비디아",
-      "recentAvg": 9.82,
-      "prevAvg": 10.96,
-      "delta": -1.14,
-      "ratio": 0.9
-    },
-    {
       "keyword": "전병우",
       "recentAvg": 2.26,
       "prevAvg": 1.26,
@@ -459,66 +452,52 @@
       "ratio": 1.8
     },
     {
-      "keyword": "복권",
-      "recentAvg": 2.25,
-      "prevAvg": 2.27,
-      "delta": -0.01,
-      "ratio": 0.99
-    },
-    {
-      "keyword": "이현경",
-      "recentAvg": 8.46,
-      "prevAvg": 8.23,
-      "delta": 0.23,
-      "ratio": 1.03
-    },
-    {
       "keyword": "상급종합병원",
-      "recentAvg": 28.74,
-      "prevAvg": 4.17,
-      "delta": 24.57,
-      "ratio": 6.89
+      "recentAvg": 0.83,
+      "prevAvg": 0.12,
+      "delta": 0.71,
+      "ratio": 6.9
     },
     {
       "keyword": "네일",
-      "recentAvg": 69.08,
-      "prevAvg": 60.51,
-      "delta": 8.58,
+      "recentAvg": 2.0,
+      "prevAvg": 1.75,
+      "delta": 0.25,
       "ratio": 1.14
     },
     {
       "keyword": "안세영 경기",
-      "recentAvg": 10.09,
-      "prevAvg": 0.79,
-      "delta": 9.3,
+      "recentAvg": 10.25,
+      "prevAvg": 0.8,
+      "delta": 9.45,
       "ratio": 12.77
     },
     {
       "keyword": "김가연",
-      "recentAvg": 33.6,
-      "prevAvg": 9.94,
-      "delta": 23.66,
+      "recentAvg": 34.14,
+      "prevAvg": 10.1,
+      "delta": 24.04,
       "ratio": 3.38
     },
     {
       "keyword": "넥슨라이브",
-      "recentAvg": 8.0,
-      "prevAvg": 0.03,
-      "delta": 7.96,
-      "ratio": 248.15
+      "recentAvg": 13.2,
+      "prevAvg": 0.05,
+      "delta": 13.14,
+      "ratio": 248.12
     },
     {
       "keyword": "김주형",
-      "recentAvg": 4.09,
-      "prevAvg": 2.96,
-      "delta": 1.13,
+      "recentAvg": 6.75,
+      "prevAvg": 4.89,
+      "delta": 1.86,
       "ratio": 1.38
     },
     {
       "keyword": "김동현",
-      "recentAvg": 20.08,
-      "prevAvg": 14.94,
-      "delta": 5.14,
+      "recentAvg": 33.15,
+      "prevAvg": 24.67,
+      "delta": 8.48,
       "ratio": 1.34
     },
     {
@@ -537,38 +516,59 @@
     },
     {
       "keyword": "12 월 14 일",
-      "recentAvg": 22.42,
-      "prevAvg": 4.0,
-      "delta": 18.41,
+      "recentAvg": 4.67,
+      "prevAvg": 0.83,
+      "delta": 3.83,
       "ratio": 5.6
     },
     {
       "keyword": "sll",
-      "recentAvg": 46.91,
-      "prevAvg": 24.04,
-      "delta": 22.87,
+      "recentAvg": 9.76,
+      "prevAvg": 5.0,
+      "delta": 4.76,
       "ratio": 1.95
     },
     {
       "keyword": "용인반도체클러스터",
-      "recentAvg": 14.44,
-      "prevAvg": 14.31,
-      "delta": 0.12,
+      "recentAvg": 3.0,
+      "prevAvg": 2.98,
+      "delta": 0.03,
       "ratio": 1.01
     },
     {
       "keyword": "김동아",
-      "recentAvg": 12.47,
-      "prevAvg": 6.33,
-      "delta": 6.14,
+      "recentAvg": 6.59,
+      "prevAvg": 3.35,
+      "delta": 3.24,
       "ratio": 1.97
     },
     {
-      "keyword": "천무 다연장로켓",
-      "recentAvg": 0.19,
-      "prevAvg": 0.0,
-      "delta": 0.19,
-      "ratio": null
+      "keyword": "임웅순",
+      "recentAvg": 32.0,
+      "prevAvg": 11.96,
+      "delta": 20.04,
+      "ratio": 2.68
+    },
+    {
+      "keyword": "이은애",
+      "recentAvg": 6.04,
+      "prevAvg": 0.22,
+      "delta": 5.81,
+      "ratio": 27.0
+    },
+    {
+      "keyword": "변호사",
+      "recentAvg": 10.62,
+      "prevAvg": 10.54,
+      "delta": 0.07,
+      "ratio": 1.01
+    },
+    {
+      "keyword": "창원시",
+      "recentAvg": 11.33,
+      "prevAvg": 11.31,
+      "delta": 0.02,
+      "ratio": 1.0
     }
   ],
   "risers": [
@@ -587,32 +587,18 @@
       "ratio": 1.6
     },
     {
-      "keyword": "상급종합병원",
-      "recentAvg": 28.74,
-      "prevAvg": 4.17,
-      "delta": 24.57,
-      "ratio": 6.89
-    },
-    {
       "keyword": "김가연",
-      "recentAvg": 33.6,
-      "prevAvg": 9.94,
-      "delta": 23.66,
+      "recentAvg": 34.14,
+      "prevAvg": 10.1,
+      "delta": 24.04,
       "ratio": 3.38
     },
     {
-      "keyword": "sll",
-      "recentAvg": 46.91,
-      "prevAvg": 24.04,
-      "delta": 22.87,
-      "ratio": 1.95
-    },
-    {
-      "keyword": "12 월 14 일",
-      "recentAvg": 22.42,
-      "prevAvg": 4.0,
-      "delta": 18.41,
-      "ratio": 5.6
+      "keyword": "임웅순",
+      "recentAvg": 32.0,
+      "prevAvg": 11.96,
+      "delta": 20.04,
+      "ratio": 2.68
     },
     {
       "keyword": "나솔사계",
@@ -636,11 +622,25 @@
       "ratio": 1.43
     },
     {
+      "keyword": "넥슨라이브",
+      "recentAvg": 13.2,
+      "prevAvg": 0.05,
+      "delta": 13.14,
+      "ratio": 248.12
+    },
+    {
       "keyword": "안세영 경기",
-      "recentAvg": 10.09,
-      "prevAvg": 0.79,
-      "delta": 9.3,
+      "recentAvg": 10.25,
+      "prevAvg": 0.8,
+      "delta": 9.45,
       "ratio": 12.77
+    },
+    {
+      "keyword": "김동현",
+      "recentAvg": 33.15,
+      "prevAvg": 24.67,
+      "delta": 8.48,
+      "ratio": 1.34
     }
   ],
   "hottest": [
@@ -694,13 +694,6 @@
       "ratio": 0.97
     },
     {
-      "keyword": "네일",
-      "recentAvg": 69.08,
-      "prevAvg": 60.51,
-      "delta": 8.58,
-      "ratio": 1.14
-    },
-    {
       "keyword": "송년회",
       "recentAvg": 65.62,
       "prevAvg": 51.16,
@@ -713,6 +706,13 @@
       "prevAvg": 60.6,
       "delta": 1.93,
       "ratio": 1.03
+    },
+    {
+      "keyword": "크리스마스",
+      "recentAvg": 60.56,
+      "prevAvg": 57.8,
+      "delta": 2.77,
+      "ratio": 1.05
     }
   ],
   "weeklyKeywords": [
@@ -1067,18 +1067,25 @@
       "ratio": 2.11
     },
     {
-      "keyword": "지민",
-      "recentAvg": 4.71,
-      "prevAvg": 4.25,
-      "delta": 0.45,
-      "ratio": 1.11
+      "keyword": "복권",
+      "recentAvg": 39.69,
+      "prevAvg": 52.53,
+      "delta": -12.84,
+      "ratio": 0.76
     },
     {
-      "keyword": "지역화폐",
-      "recentAvg": 2.6,
-      "prevAvg": 1.33,
-      "delta": 1.27,
-      "ratio": 1.95
+      "keyword": "이현경",
+      "recentAvg": 2.95,
+      "prevAvg": 0.86,
+      "delta": 2.09,
+      "ratio": 3.44
+    },
+    {
+      "keyword": "천무 다연장로켓",
+      "recentAvg": 0.01,
+      "prevAvg": 0.0,
+      "delta": 0.01,
+      "ratio": null
     },
     {
       "keyword": "케빈 워시",
@@ -1086,13 +1093,6 @@
       "prevAvg": 0.91,
       "delta": 0.01,
       "ratio": 1.01
-    },
-    {
-      "keyword": "삼성반도체",
-      "recentAvg": 0.85,
-      "prevAvg": 1.12,
-      "delta": -0.27,
-      "ratio": 0.76
     },
     {
       "keyword": "한지민",
@@ -1138,93 +1138,72 @@
     },
     {
       "keyword": "폭설",
-      "recentAvg": 28.65,
-      "prevAvg": 15.49,
-      "delta": 13.15,
+      "recentAvg": 32.12,
+      "prevAvg": 17.37,
+      "delta": 14.75,
       "ratio": 1.85
     },
     {
       "keyword": "굿파트너2",
-      "recentAvg": 61.91,
-      "prevAvg": 20.79,
-      "delta": 41.13,
+      "recentAvg": 69.43,
+      "prevAvg": 23.31,
+      "delta": 46.12,
       "ratio": 2.98
     },
     {
-      "keyword": "엔비디아",
-      "recentAvg": 31.34,
-      "prevAvg": 40.18,
-      "delta": -8.84,
-      "ratio": 0.78
-    },
-    {
       "keyword": "전병우",
-      "recentAvg": 2.32,
-      "prevAvg": 1.07,
-      "delta": 1.25,
+      "recentAvg": 2.6,
+      "prevAvg": 1.2,
+      "delta": 1.41,
       "ratio": 2.17
     },
     {
-      "keyword": "복권",
-      "recentAvg": 4.21,
-      "prevAvg": 5.57,
-      "delta": -1.36,
-      "ratio": 0.76
-    },
-    {
-      "keyword": "이현경",
-      "recentAvg": 5.7,
-      "prevAvg": 1.66,
-      "delta": 4.04,
-      "ratio": 3.44
-    },
-    {
       "keyword": "상급종합병원",
-      "recentAvg": 12.55,
-      "prevAvg": 4.01,
-      "delta": 8.54,
+      "recentAvg": 0.77,
+      "prevAvg": 0.25,
+      "delta": 0.53,
       "ratio": 3.13
     },
     {
       "keyword": "네일",
-      "recentAvg": 62.51,
-      "prevAvg": 72.25,
-      "delta": -9.74,
+      "recentAvg": 3.86,
+      "prevAvg": 4.46,
+      "delta": -0.6,
       "ratio": 0.87
     },
     {
       "keyword": "안세영 경기",
-      "recentAvg": 3.52,
-      "prevAvg": 2.64,
-      "delta": 0.88,
+      "recentAvg": 6.88,
+      "prevAvg": 5.15,
+      "delta": 1.72,
       "ratio": 1.33
     },
     {
       "keyword": "김가연",
-      "recentAvg": 17.38,
-      "prevAvg": 6.6,
-      "delta": 10.78,
+      "recentAvg": 33.92,
+      "prevAvg": 12.88,
+      "delta": 21.04,
       "ratio": 2.63
     },
     {
       "keyword": "넥슨라이브",
-      "recentAvg": 5.67,
-      "prevAvg": 1.49,
-      "delta": 4.18,
+      "recentAvg": 8.3,
+      "prevAvg": 2.18,
+      "delta": 6.11,
       "ratio": 3.8
     },
     {
       "keyword": "김주형",
-      "recentAvg": 6.42,
-      "prevAvg": 6.55,
-      "delta": -0.12,
+      "recentAvg": 9.41,
+      "prevAvg": 9.59,
+      "delta": -0.18,
       "ratio": 0.98
     },
     {
       "keyword": "김동현",
-      "recentAvg": 37.61,
-      "prevAvg": 60.52,
-      "delta": -22.91,
+      "recentAvg": 55.07,
+      "prevAvg": 88.63,
+      "delta": -33.55,
       "ratio": 0.62
     },
     {
@@ -1243,54 +1222,75 @@
     },
     {
       "keyword": "12 월 14 일",
-      "recentAvg": 13.26,
-      "prevAvg": 2.09,
-      "delta": 11.17,
+      "recentAvg": 4.14,
+      "prevAvg": 0.65,
+      "delta": 3.49,
       "ratio": 6.35
     },
     {
       "keyword": "sll",
-      "recentAvg": 41.28,
-      "prevAvg": 3.78,
-      "delta": 37.5,
+      "recentAvg": 12.88,
+      "prevAvg": 1.18,
+      "delta": 11.7,
       "ratio": 10.92
     },
     {
       "keyword": "용인반도체클러스터",
-      "recentAvg": 19.15,
-      "prevAvg": 12.74,
-      "delta": 6.41,
+      "recentAvg": 5.98,
+      "prevAvg": 3.98,
+      "delta": 2.0,
       "ratio": 1.5
     },
     {
       "keyword": "김동아",
-      "recentAvg": 37.61,
-      "prevAvg": 20.49,
-      "delta": 17.12,
+      "recentAvg": 10.04,
+      "prevAvg": 5.47,
+      "delta": 4.57,
       "ratio": 1.84
     },
     {
-      "keyword": "천무 다연장로켓",
-      "recentAvg": 0.06,
-      "prevAvg": 0.0,
-      "delta": 0.06,
-      "ratio": null
+      "keyword": "임웅순",
+      "recentAvg": 35.49,
+      "prevAvg": 0.13,
+      "delta": 35.37,
+      "ratio": 282.94
+    },
+    {
+      "keyword": "이은애",
+      "recentAvg": 1.95,
+      "prevAvg": 0.15,
+      "delta": 1.8,
+      "ratio": 13.01
+    },
+    {
+      "keyword": "변호사",
+      "recentAvg": 7.9,
+      "prevAvg": 9.69,
+      "delta": -1.79,
+      "ratio": 0.82
+    },
+    {
+      "keyword": "창원시",
+      "recentAvg": 8.35,
+      "prevAvg": 9.49,
+      "delta": -1.14,
+      "ratio": 0.88
     }
   ],
   "weeklyRisers": [
+    {
+      "keyword": "굿파트너2",
+      "recentAvg": 69.43,
+      "prevAvg": 23.31,
+      "delta": 46.12,
+      "ratio": 2.98
+    },
     {
       "keyword": "한지민",
       "recentAvg": 64.3,
       "prevAvg": 19.1,
       "delta": 45.2,
       "ratio": 3.37
-    },
-    {
-      "keyword": "굿파트너2",
-      "recentAvg": 61.91,
-      "prevAvg": 20.79,
-      "delta": 41.13,
-      "ratio": 2.98
     },
     {
       "keyword": "동지",
@@ -1300,11 +1300,11 @@
       "ratio": 2.48
     },
     {
-      "keyword": "sll",
-      "recentAvg": 41.28,
-      "prevAvg": 3.78,
-      "delta": 37.5,
-      "ratio": 10.92
+      "keyword": "임웅순",
+      "recentAvg": 35.49,
+      "prevAvg": 0.13,
+      "delta": 35.37,
+      "ratio": 282.94
     },
     {
       "keyword": "송년회",
@@ -1335,99 +1335,99 @@
       "ratio": 2.06
     },
     {
+      "keyword": "김가연",
+      "recentAvg": 33.92,
+      "prevAvg": 12.88,
+      "delta": 21.04,
+      "ratio": 2.63
+    },
+    {
       "keyword": "연말정산",
       "recentAvg": 37.12,
       "prevAvg": 17.6,
       "delta": 19.52,
       "ratio": 2.11
-    },
-    {
-      "keyword": "김동아",
-      "recentAvg": 37.61,
-      "prevAvg": 20.49,
-      "delta": 17.12,
-      "ratio": 1.84
     }
   ],
   "discovered": [
     {
-      "keyword": "임웅순",
-      "recentAvg": 32.0,
-      "prevAvg": 11.96,
-      "delta": 20.04,
-      "ratio": 2.68,
+      "keyword": "미스터트롯4",
+      "recentAvg": 68.18,
+      "prevAvg": 62.27,
+      "delta": 5.91,
+      "ratio": 1.09,
       "traffic": null
     },
     {
-      "keyword": "이은애",
-      "recentAvg": 3.46,
-      "prevAvg": 0.13,
-      "delta": 3.33,
-      "ratio": 27.0,
+      "keyword": "lg 트윈스",
+      "recentAvg": 14.28,
+      "prevAvg": 12.02,
+      "delta": 2.27,
+      "ratio": 1.19,
       "traffic": null
     },
     {
-      "keyword": "변호사",
-      "recentAvg": 6.08,
-      "prevAvg": 6.03,
-      "delta": 0.04,
-      "ratio": 1.01,
+      "keyword": "황희찬",
+      "recentAvg": 0.9,
+      "prevAvg": 0.59,
+      "delta": 0.32,
+      "ratio": 1.54,
       "traffic": null
     },
     {
-      "keyword": "창원시",
-      "recentAvg": 11.33,
-      "prevAvg": 11.31,
-      "delta": 0.02,
+      "keyword": "산트 안드레우 대 발렌시아",
+      "recentAvg": 0.0,
+      "prevAvg": 0.0,
+      "delta": 0.0,
+      "ratio": 0.0,
+      "traffic": null
+    },
+    {
+      "keyword": "liverpool vs bournemouth",
+      "recentAvg": 0.0,
+      "prevAvg": 0.0,
+      "delta": 0.0,
+      "ratio": 0.0,
+      "traffic": null
+    },
+    {
+      "keyword": "지로나 대 알라베스",
+      "recentAvg": 0.0,
+      "prevAvg": 0.0,
+      "delta": 0.0,
+      "ratio": 0.0,
+      "traffic": null
+    },
+    {
+      "keyword": "오현규",
+      "recentAvg": 7.64,
+      "prevAvg": 7.65,
+      "delta": -0.01,
       "ratio": 1.0,
       "traffic": null
     },
     {
-      "keyword": "임영웅 아임 히어로 더 스타디움",
-      "recentAvg": 0.62,
-      "prevAvg": 0.63,
-      "delta": -0.0,
-      "ratio": 0.99,
+      "keyword": "맨체스터 유나이티드 fc",
+      "recentAvg": 2.0,
+      "prevAvg": 3.21,
+      "delta": -1.21,
+      "ratio": 0.62,
       "traffic": null
     },
     {
-      "keyword": "직원",
-      "recentAvg": 0.34,
-      "prevAvg": 0.38,
-      "delta": -0.04,
-      "ratio": 0.9,
+      "keyword": "방어",
+      "recentAvg": 24.0,
+      "prevAvg": 27.96,
+      "delta": -3.96,
+      "ratio": 0.86,
       "traffic": null
     },
     {
-      "keyword": "마비노기 모바일",
-      "recentAvg": 32.23,
-      "prevAvg": 32.72,
-      "delta": -0.49,
-      "ratio": 0.99,
-      "traffic": null
-    },
-    {
-      "keyword": "산타랠리",
-      "recentAvg": 6.02,
-      "prevAvg": 7.1,
-      "delta": -1.08,
-      "ratio": 0.85,
-      "traffic": null
-    },
-    {
-      "keyword": "두산 베어스",
-      "recentAvg": 23.1,
-      "prevAvg": 28.5,
-      "delta": -5.4,
-      "ratio": 0.81,
-      "traffic": null
-    },
-    {
-      "keyword": "금",
-      "recentAvg": 70.12,
-      "prevAvg": 76.78,
-      "delta": -6.66,
-      "ratio": 0.91,
+      "keyword": "두산에너빌리티",
+      "recentAvg": 43.11,
+      "prevAvg": 59.84,
+      "delta": -16.73,
+      "ratio": 0.72,
       "traffic": null
     }
   ],
@@ -1437,16 +1437,14 @@
     "seasonal": 30,
     "discovered": 30,
     "added": [
-      "임웅순",
-      "이은애",
-      "변호사",
-      "창원시"
+      "미스터트롯4",
+      "lg 트윈스",
+      "황희찬"
     ],
     "dropped": [
-      "지민",
-      "지역화폐",
-      "삼성반도체",
-      "엔비디아"
+      "이현경",
+      "천무 다연장로켓",
+      "복권"
     ]
   }
 }
