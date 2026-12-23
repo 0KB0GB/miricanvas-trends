@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:27:57.611391+00:00",
+  "updatedAt": "2026-12-23T19:59:30.670804+00:00",
   "keywords": [
-    {
-      "keyword": "연합뉴스",
-      "addedAt": "2026-12-17",
-      "lastActive": "2026-12-21"
-    },
-    {
-      "keyword": "엄지성",
-      "addedAt": "2026-12-19",
-      "lastActive": "2026-12-21"
-    },
-    {
-      "keyword": "레알 마드리드 cf",
-      "addedAt": "2026-12-21",
-      "lastActive": "2026-12-21"
-    },
-    {
-      "keyword": "opus 5.6",
-      "addedAt": "2026-12-21",
-      "lastActive": "2026-12-21"
-    },
-    {
-      "keyword": "나솔사계",
-      "addedAt": "2026-12-14",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "방탄소년단",
-      "addedAt": "2026-12-14",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "12 월 14 일",
-      "addedAt": "2026-12-14",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "노무현",
-      "addedAt": "2026-12-17",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "이은애",
-      "addedAt": "2026-12-16",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "lg 트윈스",
-      "addedAt": "2026-12-16",
-      "lastActive": "2026-12-22"
-    },
     {
       "keyword": "상급종합병원",
       "addedAt": "2026-12-10",
@@ -62,94 +12,144 @@
       "lastActive": "2026-12-22"
     },
     {
-      "keyword": "굿파트너2",
-      "addedAt": "2026-11-27",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "김동아",
-      "addedAt": "2026-12-15",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "미스터트롯4",
-      "addedAt": "2026-12-16",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "대진연",
-      "addedAt": "2026-12-17",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "마이크론 실적발표",
-      "addedAt": "2026-12-17",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "김우석",
-      "addedAt": "2026-12-17",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "이하늬",
-      "addedAt": "2026-12-18",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "남현희",
-      "addedAt": "2026-12-19",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "듄: 파트 3",
-      "addedAt": "2026-12-19",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "이영애",
-      "addedAt": "2026-12-19",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "숲",
-      "addedAt": "2026-12-20",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "유재석",
-      "addedAt": "2026-12-21",
-      "lastActive": "2026-12-22"
-    },
-    {
       "keyword": "서장훈",
       "addedAt": "2026-12-21",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "일본 지진",
-      "addedAt": "2026-12-22",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "돌싱앤모솔2",
-      "addedAt": "2026-12-22",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "서영교",
-      "addedAt": "2026-12-22",
-      "lastActive": "2026-12-22"
-    },
-    {
-      "keyword": "푸바오",
-      "addedAt": "2026-12-22",
       "lastActive": "2026-12-22"
     },
     {
       "keyword": "한국 지진",
       "addedAt": "2026-12-22",
       "lastActive": "2026-12-22"
+    },
+    {
+      "keyword": "연합뉴스",
+      "addedAt": "2026-12-17",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "나솔사계",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "방탄소년단",
+      "addedAt": "2026-12-14",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "노무현",
+      "addedAt": "2026-12-17",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "이은애",
+      "addedAt": "2026-12-16",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "lg 트윈스",
+      "addedAt": "2026-12-16",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "굿파트너2",
+      "addedAt": "2026-11-27",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "김동아",
+      "addedAt": "2026-12-15",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "미스터트롯4",
+      "addedAt": "2026-12-16",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "대진연",
+      "addedAt": "2026-12-17",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "마이크론 실적발표",
+      "addedAt": "2026-12-17",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "김우석",
+      "addedAt": "2026-12-17",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "이하늬",
+      "addedAt": "2026-12-18",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "남현희",
+      "addedAt": "2026-12-19",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "듄: 파트 3",
+      "addedAt": "2026-12-19",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "이영애",
+      "addedAt": "2026-12-19",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "숲",
+      "addedAt": "2026-12-20",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "유재석",
+      "addedAt": "2026-12-21",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "일본 지진",
+      "addedAt": "2026-12-22",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "돌싱앤모솔2",
+      "addedAt": "2026-12-22",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "서영교",
+      "addedAt": "2026-12-22",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "푸바오",
+      "addedAt": "2026-12-22",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "국가보안법 폐지",
+      "addedAt": "2026-12-23",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "이언주",
+      "addedAt": "2026-12-23",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "연세대",
+      "addedAt": "2026-12-23",
+      "lastActive": "2026-12-23"
+    },
+    {
+      "keyword": "김희애",
+      "addedAt": "2026-12-23",
+      "lastActive": "2026-12-23"
     }
   ]
 }
